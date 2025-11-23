@@ -1,0 +1,18 @@
+
+PARA VALIDAR ACESSO:
+1. como saber que o usuário está logado.
+---> cookies, localstorage etc
+2. se tiver, devo validar o usuário.
+3. se sim, libera acesso
+
+
+PARA LOGAR:
+1. Recebe os dados do login
+2. Envia a requisição para o BACKEND validar os dados no banco de dados.
+3. Estando corretos, salva-se o token no browser.
+4. Se estiver errado informa ao usuário.
+
+PARA LOGOUT:
+1. Apaga a referência que existir no browser.
+1.1 Enviar uma requisição ao BACKEND avisando para destruir aquela referência.
+2. Atualiza a página.
